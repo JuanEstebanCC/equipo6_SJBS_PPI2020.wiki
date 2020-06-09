@@ -3,11 +3,12 @@
 ## Resumen
 
 ## Autores
-Juan Esteban Cifuentes 
 
-Walter Benitez
+BRAYAN STIVEN MEDINA
 
-Brayan Medina
+WALTER ANDRES BENITEZ
 
-Daren Arango
+JUAN ESTEBAN CIFUENTES CASTAÑEDA
+
+DAREN ARANGO VARGAS
 
