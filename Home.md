@@ -1,4 +1,5 @@
 # SmarterHome
+La mejor alternativa para tu comodidad
 
 ## Resumen
 
