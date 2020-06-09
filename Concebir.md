@@ -3,7 +3,7 @@ A medida que el tiempo avanza la necesidad de permanecer siempre alerta y activo
 
 
 ## Título del proyecto: 
-### SmarterHome
+ SmarterHome
 ## Diagrama de Espina de Pescado: 
 ![](https://i.ibb.co/pW426JQ/Captures.png)
 ## Declaración de la situación del problema:
