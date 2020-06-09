@@ -3,7 +3,8 @@
 ## Resumen
 
 ## Autores
-Autor 1
-Autor 2
-Autor 3
+Juan Esteban Cifuentes 
+Daren Arango
+Walter Benitez
+Brayan Medina
 
