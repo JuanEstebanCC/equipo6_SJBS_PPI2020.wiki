@@ -5,7 +5,7 @@ A medida que el tiempo avanza la necesidad de permanecer siempre alerta y activo
 ## Título del proyecto: 
 SmarterHome
 ## Diagrama de Espina de Pescado: 
-![file:///C:/Users/Klam/Desktop/Diagrama%20CYE.PNG](file:///C:/Users/Klam/Desktop/Diagrama%20CYE.PNG)
+![](https://ibb.co/N9B97Dd)
 ## Declaración de la situación del problema:
 Las personas a medida que pasa el tiempo en un área de trabajo o estudio va desgastando poco a poco su energía, cuando llegan a casa van en busca de  la comodidad de su hogar y así relajarse,  pero cosas tan pequeñas como el cerrar una cortina impiden su descanso merecido, esto puede causar estrés y una insatisfacción en el estado de ánimo de la persona.
 ## Identificación de los interesados:
