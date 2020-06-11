@@ -13,6 +13,11 @@ Las personas a medida que pasa el tiempo en un área de trabajo o estudio va des
 ![](https://i.ibb.co/BVrdsBn/Id-2.png)
 ![](https://i.ibb.co/NNsFZjC/Id-3.png)
 ## Visión del Producto:
+Nuestro proyecto está enfocado en los usuarios e interesados en el sistema, lo que
+buscamos es resolver la necesidad que tienen las personas de estar cómodas en su hogar o
+lugar de trabajo, buscando con nuestra app SmarterHome mayormente beneficiar a las
+personas con dificultades motrices satisfacer, avanzada edad y las personas que lleguen de
+su trabajo cansadas con ganas de descansar en la comodidad de su hogar.
 ## Validación con al menos 5 usuarios:
 
 ## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
