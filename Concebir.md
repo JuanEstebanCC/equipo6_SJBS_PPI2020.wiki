@@ -25,3 +25,5 @@ su trabajo cansadas con ganas de descansar en la comodidad de su hogar.
 ## Informe: Declaración del problema e identificación de la solución - Tablero Scrum
 
 ## Módulos Responsables:  IR
+## Referencias
+https://www.portafolio.co/economia/uno-de-cada-cinco-empleados-padece-fatiga-laboral-532213
