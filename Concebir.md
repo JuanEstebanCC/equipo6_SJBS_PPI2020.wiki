@@ -2,8 +2,8 @@
 A medida que el tiempo avanza la necesidad de permanecer siempre alerta y activo va desapareciendo lentamente, cuando llegas de una actividad rigurosa  buscas entrar a la comodidad de tu hogar y relajarte, el tener cosas por hacer cuando entras en tu zona de descanso impide una desahogo completo, y después de llegar a nuestros hogares no quisieramos tener nada que hacer excepto descansar, el abrir las persianas manualmente dificulta seguir en este estado, según un estudio, se estima que “uno de cada 5 empleados padecen estrés y fatiga en el país”, lo que afecta así mismo el rendimiento y la efectividad de las empresas.
 
 
-## Título del proyecto: 
- SmarterHome
+## SmarterHome: 
+ 
 ## Diagrama de Espina de Pescado: 
 ![](https://i.ibb.co/2FMCJCH/Captures.png)
 ## Declaración de la situación del problema:
