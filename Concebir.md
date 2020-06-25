@@ -22,10 +22,10 @@ personas con dificultades motrices, avanzada edad y las personas que lleguen de
 su trabajo cansadas con ganas de descansar en la comodidad de su hogar.
 ## Validación con al menos 5 usuarios:
 
-## Pitch de Identificación del problema a resolver (22/Jun-26/Jun):
-
-## Informe: Declaración del problema e identificación de la solución - Tablero Scrum
-
-## Módulos Responsables:  IR
+<table>
+  <tr>
+    <td>fgasdgdf</td>
+  </tr>
+</table>
 ## Referencias
 https://www.portafolio.co/economia/uno-de-cada-cinco-empleados-padece-fatiga-laboral-532213
