@@ -19,6 +19,7 @@ buscamos es resolver la necesidad que tienen las personas de estar cómodas en s
 lugar de trabajo, buscando con nuestra app SmarterHome mayormente beneficiar a las
 personas con dificultades motrices, avanzada edad y las personas que lleguen de
 su trabajo cansadas con ganas de descansar en la comodidad de su hogar.
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Cuadro+Visi%C3%B3n-1.jpg?raw=true)
 ## Validación con al menos 5 usuarios:
 
 
