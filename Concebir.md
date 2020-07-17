@@ -1,12 +1,12 @@
-## Declaración del problema, situación problema e identificación de la solución: 
-Las personas a medida que pasa el tiempo en un área de trabajo o estudio va desgastando poco a poco su energía, cuando llegan a casa van en busca de  la comodidad de su hogar y así relajarse,  pero cosas tan pequeñas como el cerrar una cortina impiden su descanso merecido, esto puede causar estrés y una insatisfacción en el estado de ánimo de la persona.
-
-No solo queremos abrir y cerrar las persianas, nuestra solución se presentará con un interfaz gráfica que pueda mostrar el estado de estas (abierto,cerrado), un historial de quien realizo cada acción y los detalles, además tendrá un sistema jerarquico de permisos que permita un mejor control y una mejor organización  al dueño o usuario principal.
-
 ## SmarterHome
  
 ## Diagrama de Espina de Pescado: 
 ![](https://i.ibb.co/2FMCJCH/Captures.png)
+
+## Declaración del problema, situación problema e identificación de la solución: 
+Las personas a medida que pasa el tiempo en un área de trabajo o estudio va desgastando poco a poco su energía, cuando llegan a casa van en busca de  la comodidad de su hogar y así relajarse,  pero cosas tan pequeñas como el cerrar una cortina impiden su descanso merecido, esto puede causar estrés y una insatisfacción en el estado de ánimo de la persona.
+
+No solo queremos abrir y cerrar las persianas, nuestra solución se presentará con un interfaz gráfica que pueda mostrar el estado de estas (abierto,cerrado), un historial de quien realizo cada acción y los detalles, además tendrá un sistema jerarquico de permisos que permita un mejor control y una mejor organización  al dueño o usuario principal.
 
 
 ## Identificación de los interesados:
