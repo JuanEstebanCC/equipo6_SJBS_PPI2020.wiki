@@ -8,7 +8,7 @@ hora.
 
 Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.
 
-### Criterios de Aceptación
+#### Criterios de Aceptación
 
  -A. Verificar si el usuario posee cortinas en su cuenta o grupo
 
@@ -31,7 +31,7 @@ Quiero: Generar grupos con otros usuarios .
 Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar
 quien abre y cierra las ventanas en tiempo real.
 
-### Criterios de Aceptación
+#### Criterios de Aceptación
 
  -A. Verificar que el usuario si este registrado en la app
 
@@ -47,7 +47,7 @@ Quiero: Tener un acceso al control de la persiana desde cualquier lugar de mi ho
 
 Para: No tener que desplazarme, y tener una mayor comodidad.
 
-### Criterios de Aceptación
+#### Criterios de Aceptación
 
 -A. Verificar la distancia de la persiana con respecto al usuario
 
@@ -66,7 +66,7 @@ Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo
 Para: Que mis persianas se abran y cierren más rápido, además de poderlo hacer de una
 manera instantánea
 
-### Criterios de Aceptación
+#### Criterios de Aceptación
 
  -A. Verificar si el usuario puede o no abrir la persiana, además si esta disponible el modo
 “rápido” para la misma.
@@ -75,3 +75,8 @@ manera instantánea
 
  -C. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
 satisfactoriamente
+
+------------
+### Mapa - Historias de usuarios
+
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Mapa_Historias_Usuarios.JPG?raw=true)
