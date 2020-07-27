@@ -1,5 +1,6 @@
 ## Historias de Usuario
 ---------------
+
 Cómo: Usuario
 
 Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y
@@ -7,7 +8,7 @@ hora.
 
 Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.
 
-#### Criterios de Aceptación
+### Criterios de Aceptación
 
  -A. Verificar si el usuario posee cortinas en su cuenta o grupo
 
