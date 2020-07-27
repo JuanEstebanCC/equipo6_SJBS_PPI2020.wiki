@@ -1,6 +1,7 @@
 ## Historias de Usuario
 ---------------
 
+## 1-
 Cómo: Usuario
 
 Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y
@@ -24,6 +25,7 @@ consulta
 
 ---------------
 
+## 2-
 Cómo: Usuario
 
 Quiero: Generar grupos con otros usuarios .
@@ -41,6 +43,8 @@ quien abre y cierra las ventanas en tiempo real.
   familiar,empresarial, o individual
 
 ---------------
+
+## 3-
 Cómo: Usuario
 
 Quiero: Tener un acceso al control de la persiana desde cualquier lugar de mi hogar
@@ -59,6 +63,8 @@ Para: No tener que desplazarme, y tener una mayor comodidad.
   satisfactoriamente
 
 ---------------
+
+## 4-
 Como: Usuario
 
 Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo
