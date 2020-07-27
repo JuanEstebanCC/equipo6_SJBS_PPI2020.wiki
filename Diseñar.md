@@ -1,49 +1,71 @@
-## # Historias de Usuario
+## Historias de Usuario
 ---------------
 Cómo: Usuario
+
 Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y
 hora.
+
 Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.
 
 ### Criterios de Aceptación
+
  -A. Verificar si el usuario posee cortinas en su cuenta o grupo
+
  -B. Comprobar el nivel de permiso que tiene el usuario y si es suficiente para completar la
 consulta
+
  -C. Comprobar el estado de la cortina y si esta está cerrada o abierta
  -D. Permitir cerrar o abrir la persiana
+
  -E. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
   satisfactoriamente
 ---------------
 Cómo: Usuario
+
 Quiero: Generar grupos con otros usuarios .
+
 Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar
 quien abre y cierra las ventanas en tiempo real.
 
 ### Criterios de Aceptación
+
  -A. Verificar que el usuario si este registrado en la app
+
  -B. Verificar que el usuario esté conectada a la red del hogar
+
  -C. Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo
   familiar,empresarial, o individual
 ---------------
 Cómo: Usuario
+
 Quiero: Tener un acceso al control de la persiana desde cualquier lugar de mi hogar
+
 Para: No tener que desplazarme, y tener una mayor comodidad.
 
 ### Criterios de Aceptación
+
 -A. Verificar la distancia de la persiana con respecto al usuario
+
 -B. Comprobar si el usuario posee los permisos suficiente para abrir o cerrar la cortina
+
 -C. Dar acceso y permitir la apertura o cierre
+
 -D. Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada
   satisfactoriamente
 ---------------
 Como:Usuario
+
 Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo
+
 Para: Que mis persianas se abran y cierren más rápido, además de poderlo hacer de una
 manera instantánea
 
 ### Criterios de Aceptación
+
  -A. Verificar si el usuario puede o no abrir la persiana, además si esta disponible el modo
 “rápido” para la misma.
+
  -B. Realizar los procesos correspondiente en el modo “rápido”
+
  -C. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
 satisfactoriamente
