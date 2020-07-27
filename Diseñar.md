@@ -85,4 +85,4 @@ satisfactoriamente
 ------------
 ### Mapa - Historias de usuarios
 
-![](https://i.ibb.co/xJ0F3LW/Mapa-Historias.jpg)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Mapa_Historias.JPG?raw=true)
