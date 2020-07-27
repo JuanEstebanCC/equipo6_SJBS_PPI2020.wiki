@@ -20,6 +20,7 @@ consulta
 
  -E. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
   satisfactoriamente
+
 ---------------
 Cómo: Usuario
 
