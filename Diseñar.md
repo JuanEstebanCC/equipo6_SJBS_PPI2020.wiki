@@ -83,6 +83,6 @@ manera instantánea
 satisfactoriamente
 
 ------------
-### Mapa - Historias de usuarios
+### Mapa - Historias de usuario
 
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Mapa_Historias.JPG?raw=true)
