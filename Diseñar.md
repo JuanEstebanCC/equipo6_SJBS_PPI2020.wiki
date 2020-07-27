@@ -59,7 +59,7 @@ Para: No tener que desplazarme, y tener una mayor comodidad.
   satisfactoriamente
 
 ---------------
-Como:Usuario
+Como: Usuario
 
 Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo
 
