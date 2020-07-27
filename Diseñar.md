@@ -7,7 +7,7 @@ hora.
 
 Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.
 
-### Criterios de Aceptación
+#### Criterios de Aceptación
 
  -A. Verificar si el usuario posee cortinas en su cuenta o grupo
 
@@ -22,6 +22,7 @@ consulta
   satisfactoriamente
 
 ---------------
+
 Cómo: Usuario
 
 Quiero: Generar grupos con otros usuarios .
@@ -37,6 +38,7 @@ quien abre y cierra las ventanas en tiempo real.
 
  -C. Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo
   familiar,empresarial, o individual
+
 ---------------
 Cómo: Usuario
 
@@ -54,6 +56,7 @@ Para: No tener que desplazarme, y tener una mayor comodidad.
 
 -D. Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada
   satisfactoriamente
+
 ---------------
 Como:Usuario
 
