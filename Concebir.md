@@ -22,6 +22,8 @@ personas con dificultades motrices, avanzada edad y las personas que lleguen de
 su trabajo cansadas con ganas de descansar en la comodidad de su hogar.
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Cuadro+Visi%C3%B3n-1.jpg?raw=true)
 ## Validación con al menos 5 usuarios:
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Validacion1.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Validacion2.JPG?raw=true)
 
 
 ## Referencias
