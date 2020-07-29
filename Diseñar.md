@@ -35,9 +35,9 @@ quien abre y cierra las ventanas en tiempo real.
 
 #### Criterios de Aceptación
 
- -A. Verificar que el usuario si este registrado en la app
+ -A. Verificar que el usuario si este registrado en la aplicación
 
- -B. Verificar que el usuario esté conectada a la red del hogar
+ -B. Verificar que el usuario esté conectada a una red de Internet
 
  -C. Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo
   familiar,empresarial, o individual
