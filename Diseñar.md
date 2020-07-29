@@ -1,3 +1,6 @@
+# Prototipo Sucio (En progreso)
+### [Ir al prototipo](https://marvelapp.com/prototype/78846af)
+
 # Historias de Usuario
 ---------------
 
@@ -86,6 +89,3 @@ satisfactoriamente
 ### Mapa - Historias de usuario
 
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Mapa_Historias.JPG?raw=true)
-
-# Prototipo Sucio (En progreso)
-### [Ir al prototipo](https://marvelapp.com/prototype/78846af)
