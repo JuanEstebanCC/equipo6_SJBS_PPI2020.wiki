@@ -105,8 +105,14 @@ satisfactoriamente
 |Cómo: Usuario |Verificar la distancia de la persiana con respecto al usuario.|
 |Quiero: Tener un acceso al control de la persiana desde cualquier lugar de mi hogar| Comprobar si el usuario posee los permisos suficiente para abrir o cerrar la cortina.|
 |Para: No tener que desplazarme, y tener una mayor comodidad.|Dar acceso y permitir la apertura o cierre.|
-|               |Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente|
+|               |Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente.|
 
+| Historias de Usuario  | Criterios de Aceptación|
+| ------------- | ------------- |
+|Como: Usuario | Verificar si el usuario puede o no abrir la persiana, además si esta disponible el modo
+“rápido” para la misma.|
+|Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo.| Realizar los procesos correspondiente en el modo “rápido”.|
+|Para: Que mis persianas se abran y cierren más rápido, además de poderlo hacer de una manera instantánea.|Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente.|
 
 ------------
 ### Mapa - Historias de usuario
