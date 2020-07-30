@@ -111,7 +111,7 @@ satisfactoriamente
 | ------------- | ------------- |
 |Como: Usuario | Verificar si el usuario puede o no abrir la persiana, además si esta disponible el modo
 “rápido” para la misma.|
-|Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo.| Realizar los procesos correspondiente en el modo “rápido”.|
+|Quiero: Tener acceso rápido de mis persianas de mi casa o lugar de trabajo.|Realizar los procesos correspondiente en el modo “rápido”. |
 |Para: Que mis persianas se abran y cierren más rápido, además de poderlo hacer de una manera instantánea.|Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente.|
 
 ------------
