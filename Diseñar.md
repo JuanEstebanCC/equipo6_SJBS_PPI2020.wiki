@@ -90,7 +90,10 @@ satisfactoriamente
 | ------------- | ------------- |
 |Cómo: Usuario | Verificar si el usuario posee cortinas en su cuenta o grupo  |
 |Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.|Comprobar el nivel de permiso que tiene el usuario y si es suficiente para completar la consulta|
-|Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.| |           |
+|Para: Informarme de la situación de la persiana, si esta está abierta o cerrada. | Comprobar el estado de la cortina y si esta está cerrada o abierta       |
+|              | Permitir cerrar o abrir la persiana |
+|              |Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
+  satisfactoriamente|
 
 
 
