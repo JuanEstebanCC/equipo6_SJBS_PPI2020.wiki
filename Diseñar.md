@@ -12,16 +12,15 @@
 |              | Permitir cerrar o abrir la persiana |
 |              |Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente.|       
 
+---------------
+
 | Historias de Usuario  | Criterios de Aceptación|
-
--------------------------------
-
 | ------------- | ------------- |
 |Cómo: Usuario |Verificar que el usuario si este registrado en la aplicación.|
 |Quiero: Generar grupos con otros usuarios .|Verificar que el usuario esté conectada a una red de Internet.|
 |Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar quien abre y cierra las ventanas en tiempo real. |Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo familiar,empresarial, o individual.|
 
---------------------------------------------
+---------------
 
 | Historias de Usuario  | Criterios de Aceptación|
 | ------------- | ------------- |
@@ -30,7 +29,7 @@
 |Para: No tener que desplazarme, y tener una mayor comodidad.|Dar acceso y permitir la apertura o cierre.|
 |               |Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente.|
 
---------------------------------------------------
+---------------
 
 | Historias de Usuario  | Criterios de Aceptación|
 | ------------- | ------------- |
