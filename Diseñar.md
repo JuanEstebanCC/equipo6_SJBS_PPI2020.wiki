@@ -100,7 +100,12 @@ satisfactoriamente
 |Quiero: Generar grupos con otros usuarios .|Verificar que el usuario esté conectada a una red de Internet.|
 |Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar quien abre y cierra las ventanas en tiempo real. |Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo familiar,empresarial, o individual.|
 
-
+| Historias de Usuario  | Criterios de Aceptación|
+| ------------- | ------------- |
+|Cómo: Usuario |Verificar la distancia de la persiana con respecto al usuario.|
+|Quiero: Tener un acceso al control de la persiana desde cualquier lugar de mi hogar| Comprobar si el usuario posee los permisos suficiente para abrir o cerrar la cortina.|
+|Para: No tener que desplazarme, y tener una mayor comodidad.|Dar acceso y permitir la apertura o cierre.|
+|               |Mostrar los resultados de la acción solicitada por el usuario y si esta fue finalizada satisfactoriamente|
 
 
 ------------
