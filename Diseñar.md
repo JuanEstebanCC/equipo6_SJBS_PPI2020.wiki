@@ -98,8 +98,7 @@ satisfactoriamente
 | ------------- | ------------- |
 |Cómo: Usuario |Verificar que el usuario si este registrado en la aplicación.|
 |Quiero: Generar grupos con otros usuarios .|Verificar que el usuario esté conectada a una red de Internet.|
-|Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar
- quien abre y cierra las ventanas en tiempo real.  |Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo
+|Para: Interactuar con los demás miembros de mi familia o grupo empresarial, además verificar quien abre y cierra las ventanas en tiempo real. |Dar permisos a ciertas funcionalidades dependiendo de su rango en el grupo
  familiar,empresarial, o individual.|
 
 
