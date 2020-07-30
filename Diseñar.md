@@ -6,7 +6,9 @@
 
 ### 1-
 
-
+Cómo: Usuario
+Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.  
+Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.
 
 
 
@@ -84,12 +86,13 @@ manera instantánea
  -C. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
 satisfactoriamente
 
-| Historias de Usuario | Criterios de aceptación |
-| --- | --- |
-| Cómo: Usuario
-Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.  
-Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.| List all new or modified files |
-| git diff | Show file differences that haven't been staged |
+| First Header  | Second Header |
+| ------------- | ------------- |
+| Cómo: Usuario | Content Cell  |
+|Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.|       |
+|                               | |           |
+|---------------|---------------|
+| Content Cell  | Content Cell  |
 
 
 ------------
