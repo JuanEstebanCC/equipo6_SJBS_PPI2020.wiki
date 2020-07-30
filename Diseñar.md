@@ -86,13 +86,13 @@ manera instantánea
  -C. Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
 satisfactoriamente
 
-| First Header  | Second Header |
+| Historias de Usuario  | Criterios de Aceptación|
 | ------------- | ------------- |
-| Cómo: Usuario | Content Cell  |
-|Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.|       |
-|                               | |           |
-|---------------|---------------|
-| Content Cell  | Content Cell  |
+|Cómo: Usuario | Verificar si el usuario posee cortinas en su cuenta o grupo  |
+|Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.||Comprobar el nivel de permiso que tiene el usuario y si es suficiente para completar la consulta|
+|Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.| |           |
+
+
 
 
 ------------
