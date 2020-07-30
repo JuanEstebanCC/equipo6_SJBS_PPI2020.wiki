@@ -87,8 +87,8 @@ satisfactoriamente
 | Historias de Usuario | Criterios de aceptación |
 | --- | --- |
 | Cómo: Usuario
-Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y
-hora.  Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.| List all new or modified files |
+Quiero: Ver el estado de cada persiana que este en mi grupo de hogar, en cualquier momento y hora.  
+Para: Informarme de la situación de la persiana, si esta está abierta o cerrada.| List all new or modified files |
 | git diff | Show file differences that haven't been staged |
 
 
