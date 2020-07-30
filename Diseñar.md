@@ -93,7 +93,7 @@ satisfactoriamente
 |Para: Informarme de la situación de la persiana, si esta está abierta o cerrada. | Comprobar el estado de la cortina y si esta está cerrada o abierta       |
 |              | Permitir cerrar o abrir la persiana |
 |              |Exponer los resultados de la acción solicitada por el usuario y si esta fue finalizada
-  satisfactoriamente|
+ satisfactoriamente|         |
 
 
 
