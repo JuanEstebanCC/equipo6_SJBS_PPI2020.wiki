@@ -41,3 +41,7 @@
 ### Mapa - Historias de usuario
 
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Mapa_Historias.JPG?raw=true)
+
+# Validación 
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/validacionprototipo1.jpg?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/validacionprototipo2.jpg?raw=true)
