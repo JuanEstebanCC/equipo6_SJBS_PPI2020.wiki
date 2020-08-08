@@ -1,4 +1,4 @@
-# Prototipo Sucio (En progreso)
+# Prototipo Sucio 
 ### [Ir al prototipo](https://marvelapp.com/prototype/78846af)
 
 # Historias de Usuario
