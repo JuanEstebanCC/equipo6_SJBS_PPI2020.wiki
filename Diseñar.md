@@ -45,3 +45,6 @@
 # Validación 
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/validacionprototipo1.jpg?raw=true)
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/validacionprototipo2.jpg?raw=true)
+
+# Cuadro de objetos
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Cuadro%20OOUX.JPG?raw=true)
