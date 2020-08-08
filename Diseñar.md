@@ -7,10 +7,17 @@
 | ------------- | ------------- |
 |Como: Usuario |Verificar que el usuario tenga algún grupo generado|
 |Quiero: poder realizar cambios estéticos a los grupos generados por mí|Comprobar que el usuario sea quien genero el grupo o tenga los permisos necesarios para poder hacer cambios estéticos al grupo|
-|Para: poder identificar el grupo en el que me encuentro y dar le una libre personalización |                      |
+|Para: poder identificar el grupo en el que me encuentro y darle una libre personalización |                      |
 
+| Historias de Usuario  | Criterios de Aceptación|
+| ------------- | ------------- |
+|Como: Usuario |Verificar el método por el cual se desea registrar, ya sea por Google, Facebook o por email|
+|Quiero: poder generar una cuenta directamente con la aplicación| Verificar si los campos requeridos para rellenar están completos y no incumplen ningún norma|
+|Para: tener una relación más directa con la aplicación por medio de una cuenta,pudiendo tener acceso a las diversas funcionalidad  | Hacer el proceso de verificación de la cuenta con un correo electrónico, o número de celular |
 
-
+| Historias de Usuario  | Criterios de Aceptación|
+| ------------- | ------------- |
+|Como: Usuario  |               |
 
 | Historias de Usuario  | Criterios de Aceptación|
 | ------------- | ------------- |
