@@ -3,6 +3,14 @@
 
 # Historias de Usuario
 ---------------
+| Historias de Usuario  | Criterios de Aceptación|
+| ------------- | ------------- |
+|Como: Usuario |Verificar que el usuario tenga algún grupo generado|
+|Quiero: poder realizar cambios estéticos a los grupos generados por mí|Comprobar que el usuario sea quien genero el grupo o tenga los permisos necesarios para poder hacer cambios estéticos al grupo|
+|Para: poder identificar el grupo en el que me encuentro y dar le una libre personalización |                      |
+
+
+
 
 | Historias de Usuario  | Criterios de Aceptación|
 | ------------- | ------------- |
