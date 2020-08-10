@@ -66,3 +66,11 @@
 
 # Cuadro de objetos
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/Cuadro%20OOUX.JPG?raw=true)
+
+# Flujo de tareas
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl1.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl2.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl3.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl4.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl5.JPG?raw=true)
+![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl6.JPG?raw=true)
