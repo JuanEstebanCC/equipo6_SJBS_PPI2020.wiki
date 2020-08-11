@@ -76,3 +76,4 @@
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl6.JPG?raw=true)
 
 # Prototipo de Alta Fidelidad
+[Ir al prototipo](https://marvelapp.com/prototype/78846af)
