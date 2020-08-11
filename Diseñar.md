@@ -74,3 +74,5 @@
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl4.JPG?raw=true)
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl5.JPG?raw=true)
 ![](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/Imagenes/fl6.JPG?raw=true)
+
+# Prototipo de Alta Fidelidad
