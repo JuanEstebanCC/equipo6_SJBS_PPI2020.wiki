@@ -1,5 +1,5 @@
-# Prototipo Sucio 
-### [Ir al prototipo](https://marvelapp.com/prototype/78846af)
+# Prototipo de Baja Fidelidad
+### [Ir al prototipo](https://marvelapp.com/prototype/5002ij7)
 
 # Historias de Usuario
 ---------------
