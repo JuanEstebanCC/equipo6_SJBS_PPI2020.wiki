@@ -10,3 +10,6 @@
 ## Modelo Lógico
 ![](https://i.ibb.co/FHwLT1F/Modelo-L-gico.png)
 
+
+## Construcción de la BD haciendo uso de MySQL
+[Base de datos](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/BD/smarterhome.sql)
