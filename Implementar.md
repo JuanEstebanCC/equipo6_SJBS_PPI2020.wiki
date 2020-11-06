@@ -15,6 +15,5 @@
 [Base de datos](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/blob/master/BD/smarterhome.sql)
 
 ## Servicios principales - Backend
-[Grupos](https://repl.it/@JuanEstebanCC/Servicio-Dispositivos#src/routes/routes.js)
+[Carpeta](https://github.com/JuanEstebanCC/equipo6_SJBS_PPI2020/tree/master/Backend)
 
-[Dispositivos](https://codesandbox.io/s/conecxionservidorcongrupos-f7hmy?file=/src/routes/routes.js)
