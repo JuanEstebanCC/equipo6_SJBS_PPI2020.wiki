@@ -1,5 +1,6 @@
 ## Implementación en el Frontend haciendo uso de ReactJS evidenciando la navegación de acuerdo con los prototipos de alta fidelidad
 [Vídeo](https://youtu.be/GQ2Di-dSuUc)
+
 [Deploy en Vercel](https://equipo6-sjbs-ppi-2020-4tvx8sesa.vercel.app/)
 
 ## Modelo Entidad-Relación
