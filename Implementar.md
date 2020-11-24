@@ -10,7 +10,7 @@
 [Documento](https://docs.google.com/document/d/1hhbrKriqQPeilXOloonuFpzI1HRRw1tnwrhXWkEliYk/edit?usp=sharing)
 
 ## Modelo Lógico
-![](https://i.ibb.co/FHwLT1F/Modelo-L-gico.png)
+![](https://i.ibb.co/5cHF07D/Modelo-L-gico.png)
 
 
 ## Construcción de la BD haciendo uso de MySQL
